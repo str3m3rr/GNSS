@@ -1,0 +1,20 @@
+{
+  "split_date": "2025-10-07T22:22:53.766712",
+  "input_rows": 7906,
+  "train_rows": 5535,
+  "test_rows": 793,
+  "train_time_range": {
+    "start": "2025-09-04 00:00:00+00:00",
+    "end": "2025-09-10 22:00:00+00:00"
+  },
+  "test_time_range": {
+    "start": "2025-09-11 00:00:00+00:00",
+    "end": "2025-09-11 22:00:00+00:00"
+  },
+  "input_file": "C:\\Users\\Nitro5\\Desktop\\SIH2025\\notebook\\output\\train4.csv",
+  "train_file": "C:\\Users\\Nitro5\\Desktop\\SIH2025\\notebook\\output\\finaltrain.csv",
+  "test_file": "C:\\Users\\Nitro5\\Desktop\\SIH2025\\notebook\\output\\test.csv",
+  "feature_count": 113,
+  "train_sats": 9,
+  "test_sats": 9
+}

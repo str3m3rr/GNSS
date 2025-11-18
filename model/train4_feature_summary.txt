@@ -1,0 +1,129 @@
+GNSS Advanced Feature Engineering Summary
+==================================================
+
+Dataset shape: (7906, 113)
+Total features: 113
+Date range: 2025-09-04 00:00:00+00:00 to 2025-09-13 22:00:00+00:00
+Satellites: ['G04', 'G07', 'G09', 'G13', 'G24', 'G28', 'G30', 'G31', 'G32']
+Constellations: ['G']
+
+Feature Categories:
+--------------------
+
+Geometric Features (5):
+  - elevation_deg
+  - azimuth_deg
+  - broadcast_elevation_deg
+  - broadcast_azimuth_deg
+  - sun_angle_deg
+
+Orbital Dynamics Features (14):
+  - velocity_x
+  - velocity_y
+  - velocity_z
+  - broadcast_velocity_x
+  - broadcast_velocity_y
+  - broadcast_velocity_z
+  - velocity_magnitude
+  - broadcast_velocity_magnitude
+  - orbital_period_hours
+  - clock_dominant_period_hours
+  - velocity_error_x
+  - velocity_error_y
+  - velocity_error_z
+  - velocity_error_magnitude
+
+Temporal Features (16):
+  - time
+  - hour
+  - minute
+  - day_of_year
+  - day_of_week
+  - hour_sin
+  - hour_cos
+  - minute_sin
+  - minute_cos
+  - day_of_year_sin
+  - day_of_year_cos
+  - seconds_since_start
+  - gps_week
+  - time_of_week
+  - orbital_period_hours
+  - clock_dominant_period_hours
+
+Error Features Features (64):
+  - Clock_Error_ns
+  - Orbit_Error_X_m
+  - Orbit_Error_Y_m
+  - Orbit_Error_Z_m
+  - Clock_Error_ns_detrended
+  - Clock_Error_ns_trend
+  - Orbit_Error_X_m_detrended
+  - Orbit_Error_X_m_trend
+  - Orbit_Error_Y_m_detrended
+  - Orbit_Error_Y_m_trend
+  - Orbit_Error_Z_m_detrended
+  - Orbit_Error_Z_m_trend
+  - position_error_3d
+  - range_error
+  - cross_track_error
+  - along_track_error
+  - velocity_error_x
+  - velocity_error_y
+  - velocity_error_z
+  - velocity_error_magnitude
+  - Clock_Error_ns_lag_1
+  - Clock_Error_ns_lag_2
+  - Clock_Error_ns_lag_3
+  - Clock_Error_ns_lag_6
+  - Clock_Error_ns_lag_12
+  - Clock_Error_ns_rolling_mean_3
+  - Clock_Error_ns_rolling_std_3
+  - Clock_Error_ns_rolling_mean_6
+  - Clock_Error_ns_rolling_std_6
+  - Clock_Error_ns_rolling_mean_12
+  - Clock_Error_ns_rolling_std_12
+  - Orbit_Error_X_m_lag_1
+  - Orbit_Error_X_m_lag_2
+  - Orbit_Error_X_m_lag_3
+  - Orbit_Error_X_m_lag_6
+  - Orbit_Error_X_m_lag_12
+  - Orbit_Error_X_m_rolling_mean_3
+  - Orbit_Error_X_m_rolling_std_3
+  - Orbit_Error_X_m_rolling_mean_6
+  - Orbit_Error_X_m_rolling_std_6
+  - Orbit_Error_X_m_rolling_mean_12
+  - Orbit_Error_X_m_rolling_std_12
+  - Orbit_Error_Y_m_lag_1
+  - Orbit_Error_Y_m_lag_2
+  - Orbit_Error_Y_m_lag_3
+  - Orbit_Error_Y_m_lag_6
+  - Orbit_Error_Y_m_lag_12
+  - Orbit_Error_Y_m_rolling_mean_3
+  - Orbit_Error_Y_m_rolling_std_3
+  - Orbit_Error_Y_m_rolling_mean_6
+  - Orbit_Error_Y_m_rolling_std_6
+  - Orbit_Error_Y_m_rolling_mean_12
+  - Orbit_Error_Y_m_rolling_std_12
+  - Orbit_Error_Z_m_lag_1
+  - Orbit_Error_Z_m_lag_2
+  - Orbit_Error_Z_m_lag_3
+  - Orbit_Error_Z_m_lag_6
+  - Orbit_Error_Z_m_lag_12
+  - Orbit_Error_Z_m_rolling_mean_3
+  - Orbit_Error_Z_m_rolling_std_3
+  - Orbit_Error_Z_m_rolling_mean_6
+  - Orbit_Error_Z_m_rolling_std_6
+  - Orbit_Error_Z_m_rolling_mean_12
+  - Orbit_Error_Z_m_rolling_std_12
+
+Environmental Features (3):
+  - sun_satellite_distance
+  - sun_angle_deg
+  - in_earth_shadow
+
+Wavelet Features (4):
+  - wavelet_detail1_std
+  - wavelet_detail2_std
+  - wavelet_detail3_std
+  - wavelet_approx_std

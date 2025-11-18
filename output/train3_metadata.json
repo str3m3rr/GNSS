@@ -1,0 +1,18 @@
+{
+  "source": "C:\\Users\\Nitro5\\Desktop\\SIH2025\\notebook\\output\\train2.csv",
+  "rows": 7906,
+  "satellites": 9,
+  "coverage_threshold": 0.8,
+  "frequency": "15min",
+  "kept_svs": [
+    "G04",
+    "G07",
+    "G09",
+    "G13",
+    "G24",
+    "G28",
+    "G30",
+    "G31",
+    "G32"
+  ]
+}
